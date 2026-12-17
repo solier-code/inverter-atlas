@@ -17,7 +17,7 @@ A successful rebuild accounts for the bytes of one program. A successful instruc
 ## Open research questions
 
 1. **Storage.** Which queued keys persist across a power cycle? Correlate a documented change with the serial transaction and subsequent readback.
-2. **Firmware revisions.** Does the 8.33 queue consumer handle the missing E20F update elsewhere? Find the consumer and trace both paths with equivalent inputs.
+2. **Firmware revisions.** *Partly answered* (see [the E403 study](../research/hesp/README.md#where-the-e20f-update-went-in-833110)): on 8.33.110 a profile-change detector calls the profile initializer, which emits the E20F update that the register handler no longer sends. A clean-room reimplementation with a public regression test is still outstanding, as is independent confirmation of the factory-configuration path where E403 = 9 can be saved with E20F = 0.
 3. **Interrupts.** What releases the grid program from polling? Identify the configured source and verify a serviced interrupt.
 4. **Board identity.** Which processor and board revisions match each package? Resolve contradictory model labels before interpreting a change as capacity dependent.
 5. **Signal paths.** Which physical signals reach the converters, and which outputs drive each contact? Establish transport, scale, timing and direction from independent evidence.
