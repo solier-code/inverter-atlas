@@ -12,6 +12,7 @@ Choose a check based on the claim you want to verify. A source test can confirm 
 | Can every application byte be reproduced? | [Static recovery](recovery.md) | Three program images, Python and a compatible Ghidra installation |
 | How do the selected routines interact with other components? | `make verify` | One matching package per run |
 | Can I run the tests in a local Mac application? | [Build Inverter Atlas.app](macos.md) | macOS, Apple developer tools and Node.js |
+| Can I run the local app on Linux or Windows? | [Linux](linux.md) · [Windows](windows.md) | GTK/WebKit2GTK, or MSVC with the WebView2 SDK |
 | How can I examine a display transaction? | [Interactive simulator](#interactive-simulator) | Browser and a matching package |
 
 ## Public regression checks

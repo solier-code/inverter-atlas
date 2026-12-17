@@ -13,8 +13,10 @@
 !/docs/architecture.md
 !/docs/banner.svg
 !/docs/findings.md
+!/docs/linux.md
 !/docs/macos.md
 !/docs/recovery.md
+!/docs/windows.md
 !/docs/testing.md
 !/models/equipment-room.html
 !/profiles/deye.json
@@ -43,10 +45,16 @@
 !/src/hesp/screen.js
 !/src/hesp/ui.js
 !/src/launch.js
+!/src/app/study_cli.c
+!/src/app/study_cli.h
+!/src/linux/app.c
 !/src/macos/App.swift
 !/src/macos/Study.h
 !/src/macos/Study.c
 !/src/macos/study.html
+!/src/windows/app.cpp
+!/src/windows/webview_host.cpp
+!/src/windows/webview_host.h
 !/src/settings/settings.c
 !/src/settings/settings.h
 !/src/start.html
@@ -73,6 +81,9 @@
 !/tools/audit.py
 !/tools/build.cjs
 !/tools/build-mac.sh
+!/tools/build-linux.sh
+!/tools/build-windows.ps1
+!/tools/windows-check.sh
 !/tools/findings.py
 !/tools/recover.py
 !/tools/recovery/Encode.java

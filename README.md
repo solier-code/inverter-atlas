@@ -82,7 +82,7 @@ The broader settings study covers 76 register decisions in 8.32.121. Its C imple
 
 ## Validation tools
 
-**[Build the local macOS app](docs/macos.md)** with `make mac-check`. Choose **Firmware package** to load verified original or reassembled programs. Choose **Reconstructed C** to test recovered settings logic without vendor files. The source implementation covers selected routines only.
+**Build the local desktop app** — [macOS](docs/macos.md) (`make mac-check`), [Linux](docs/linux.md) (`make linux-check`) or [Windows](docs/windows.md) (`tools/build-windows.ps1`). Choose **Firmware package** to load verified original or reassembled programs. Choose **Reconstructed C** to test recovered settings logic without vendor files. All three share one C decision core, so results match; the source implementation covers selected routines only.
 
 Run `make test` for the public regression suite and `make audit` to review the source distribution. The [optional simulator](docs/testing.md#interactive-simulator) helps examine display traffic, selected routines and startup traces. Its electrical model runs separately from the controller programs. No physical inverter is required.
 

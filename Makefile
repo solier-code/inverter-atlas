@@ -53,3 +53,16 @@ mac: build
 
 mac-check: mac
 	"dist/Inverter Atlas.app/Contents/MacOS/InverterAtlas" --self-test
+
+.PHONY: linux linux-check windows windows-check
+linux: build
+	bash tools/build-linux.sh
+
+linux-check: linux
+	"dist/Inverter Atlas.linux/InverterAtlas" --self-test
+
+windows: build
+	@echo "Build the Windows app on Windows: pwsh tools/build-windows.ps1 (needs MSVC and the WebView2 SDK). See docs/windows.md."
+
+windows-check: build
+	bash tools/windows-check.sh
