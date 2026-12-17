@@ -6,6 +6,15 @@
 
 ![SRNE HESP 8.32.121 main image. Of 475,136 bytes, assembly accounts for 305,546, startup records for 5,788 and other data for 163,802.](docs/banner.svg)
 
+## How the research works
+
+1. **Decompile privately.** The [recovery tools](docs/recovery.md) take your own authorized firmware and split it into assembly, startup records and data. They then reassemble these and compare the rebuild with the original, byte for byte. All six SRNE programs rebuild byte-identically. This output stays on your machine and is never published.
+2. **Reimplement in a clean room.** From the documented behavior we write new C that contains no vendor code, and publish it here under the MIT license. For example, [profile.c](research/hesp/profile.c) reimplements the 8.33 grid profile handler.
+3. **Test against the original.** An instruction interpreter runs the original routine locally on the same inputs as the clean-room code and compares the results. The grid profile handler matches on 396 cases per release, and the broader settings model on 57,456.
+4. **Record what is still unknown.** Byte coverage shows that a rebuild reproduces the input. It does not show that every instruction is understood. Unresolved behavior goes in the [open questions](docs/architecture.md#open-research-questions).
+
+Nothing built from this repository is validated for installation on an inverter.
+
 ## Research coverage
 
 The first family under investigation is **SRNE HESP**. Each release contains a main controller application, a grid controller application and a display program. The project tracks them together by [SHA-256 fingerprint](profiles/hesp.json).
