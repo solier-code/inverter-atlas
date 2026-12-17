@@ -1,0 +1,1124 @@
+{
+ "_about": "Third-party collection fingerprints for identification only. Paths are the collection's own labels and do NOT establish model compatibility. No firmware bytes are included. Redistribution rights are unresolved.",
+ "_source": "https://github.com/Mights001/DeyeFirmware",
+ "_commit": "a97c3d2a24340cbc4d1d19024a8475565511985d",
+ "count": 186,
+ "files": [
+  {
+   "path": "Controller/1PH/LV/MCU2_6029US_NC_NR8K59V_R1.bin",
+   "bytes": 240640,
+   "sha256": "1213835587b56def754b719eb7de6ae440ead9f5c277b86bd0a86b23129c6d25",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/MCU2_9029US_NC_NR16K59V_R2.bin",
+   "bytes": 254976,
+   "sha256": "580fb776da1ec792121f1f51ce8d6648532c7837d88cfea099ec24a670337176",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/MCU2_B029US_NC_NR10K59V_R1.bin",
+   "bytes": 253952,
+   "sha256": "d1e76cbfb0a70ff7e3fb99698d4b68334641bd27c3d8ae4428dc0c600420ecb9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/MCU2_B029US_NC_NR10K59V_R3.bin",
+   "bytes": 254976,
+   "sha256": "5665f31f5b82c170f6f51ca32b36ea7c77a82b8c1c4d6675b5239756d16564ff",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_3D6K_MCU2_V2386-NR.bin",
+   "bytes": 204800,
+   "sha256": "4717891cc86c60c8351c6dcf91603c0c75b03c11f8b9866d910f4feae39c3963",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_3D6K_MCU2_V2388-NR_R.bin",
+   "bytes": 212992,
+   "sha256": "fc06933f4b06dfdb4c552d174977fd0b7f543734ca420f96807d52c6a29facf2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_5K_MCU2_V3387-NR.bin",
+   "bytes": 206848,
+   "sha256": "d28f2234607300134ffc141fd116e5e7e6c8a2596fe0dd1195f42889215ffa58",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_5K_MCU2_V3388-NR_R.bin",
+   "bytes": 212992,
+   "sha256": "9ff69f4cf2142a9457656d3e6452ae6f5567fefe9a8dec1fcc30fd131576bf41",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_6K_MCU2_V4385-NR.bin",
+   "bytes": 200704,
+   "sha256": "37186ab077470a50ad07c593ae681a5c1067d5e7fbea9aedfd51077ce86ebf3a",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_6K_MCU2_V4387-NR.bin",
+   "bytes": 206848,
+   "sha256": "bba0d99beca0ba4aeccebbc700c76e813e6b838d3bc9a98be09a2d879eeab686",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_6K_MCU2_V4388-NR_R.bin",
+   "bytes": 212992,
+   "sha256": "385c335b49cc97a322f579e84ad65dbf6c0f2f23de0d45c6a64fa882a9ccbed9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_6K_MCU2_V4390-NR_R1.bin",
+   "bytes": 230400,
+   "sha256": "d6cf861503a0de77d36efbf7f3c92399bc63eb94c98046ceb1df3b4f8cda6771",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_8K_MCU2_V5388NR_R1_1763465743879306.bin",
+   "bytes": 212992,
+   "sha256": "d0093ba238fb18073c1e6382f0bebd09c0b044d8132e3fcfb11e82d0efda8dd3",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_8K_MCU2_V5389-NR_R2.bin",
+   "bytes": 228352,
+   "sha256": "5a0742fbdbc3b0849989724620cb36d87f92c0d52685b7c12341b8ab898e08b9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_8K_MCU2_V5390-NR_R1.bin",
+   "bytes": 230400,
+   "sha256": "c8e9d473387cb2092ae9933dbfabeddafa85bf0814c46d9e357a184ba4db8aab",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/1PH/LV/SG_8K_MCU2_V5390-NR_R3.bin",
+   "bytes": 231424,
+   "sha256": "f67251e4375d47dc42935cbcac5b22b0c51fc53a02154b509df3b35995de92ed",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1077-0620.bin",
+   "bytes": 279552,
+   "sha256": "c352a424a055b6c213b0cb94bb3ed8113a44e2874c34b86c3e19bd58dea8edda",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1086-1030.bin",
+   "bytes": 292864,
+   "sha256": "1e2e286fefd39b6401b937289174da98b312bf7a6c85d052be498b771aa1bf17",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1087-1223.bin",
+   "bytes": 296960,
+   "sha256": "9bdd42428e918ba25feb1336803bfc132f7ebc95ff31fdf4256eba4c1f1019c4",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1091-0124.bin",
+   "bytes": 299008,
+   "sha256": "fa081851dc53072dd360b8e007662a9ea9f16e139232599f86520d07626d59d4",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1095-0407.bin",
+   "bytes": 302080,
+   "sha256": "02e621b33e6c9b46b9d4eff5e82fcb572daf4c0c53670c03f9eb007bc73b6a1c",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1096-0416.bin",
+   "bytes": 302080,
+   "sha256": "3eb07eebcc6cdfb8be44bf5a582c292b8b3c0e926dadfd399f0df0985ef34015",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1098-0709.bin",
+   "bytes": 304128,
+   "sha256": "7f36a4612be848b25f5d1564ff98569ba9fd4eff9b5451ae5a6328a9c997336c",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1110-0212.bin",
+   "bytes": 318464,
+   "sha256": "23cd070961d57c24226274504758755d05fe2b4b4984ad0de32ec2b1a33b3187",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1122-0526.bin",
+   "bytes": 318464,
+   "sha256": "452c302b0a07d428eda0ed128259df751851172475f62f40e5355ea0fb7ffb31",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1133-0825.bin",
+   "bytes": 333824,
+   "sha256": "e82298ff320d2cf660d4b21f94ba63204327755eaf109f95816e598d5bdb87a2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1134-0921.bin",
+   "bytes": 333824,
+   "sha256": "4af2c7cc0f2a8bcdda950e9c6e06b3648d34b3a2708d59162eb58f2c97bd3673",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V300x-1135-1012-Released.bin",
+   "bytes": 333824,
+   "sha256": "1a34139343526b35614903ade721f86aa52af40b5492aba8d84399b7d67a8b8b",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG15KHP3-V3x0x-F094-250723.bin",
+   "bytes": 314368,
+   "sha256": "51eaa92300bb12a66e683cd1c535f242f22da87bfe45bdcf79ec735611d3772a",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1061-0814.bin",
+   "bytes": 261120,
+   "sha256": "a9802043e66f5a04cdb562e4bccd99c711d6e7fc7a4696a7e46554a6df1fcf93",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1077-0620_054448.bin",
+   "bytes": 284672,
+   "sha256": "f4bfe42d76354aa1f37d853af46123261d84ef138efb779e45608538aac20947",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1083-0826.bin",
+   "bytes": 294912,
+   "sha256": "913ebc704d37d2719750b7e136c0c9055eab6a32f89739ade09886fa9afe1769",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1087-1223.bin",
+   "bytes": 302080,
+   "sha256": "7df96b5748543d2b79c378deecc17d3cc19273aeae1e73c88ad38e9c30bb5607",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1095-0407.bin",
+   "bytes": 307200,
+   "sha256": "c297d54aa171a6d8b55d0deb91cf46676b06ce2bc0071c52d888599b0be05772",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1096-0416.bin",
+   "bytes": 307200,
+   "sha256": "deb1f3e2d804f9ac7ca1bbcb1bd4790913bc0fb308d63ac1088a861231c4251a",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1098-0709.bin",
+   "bytes": 310272,
+   "sha256": "197be43f824787ade0eb4ba69cea3da23e57520afc1ed074e3b545838a95b451",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1100-1121.bin",
+   "bytes": 317440,
+   "sha256": "328bd0ec77efb4959273da567ca9e87a21044407011216b67da462fb2dd4b35b",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1110-0212.bin",
+   "bytes": 325632,
+   "sha256": "cf67246d4462e9ebb6a99c82be326f3c6ba34b6dab4df8b9007d7caf6e954d77",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1133-0825.bin",
+   "bytes": 342016,
+   "sha256": "f6038706412b092d2523b6453a22aca60095a60b53839d8e17da334620cd53a7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG50KHP3-V310x-1135-1012-Released.bin",
+   "bytes": 342016,
+   "sha256": "02f808404ee87ae14c22505fc40d19d692a7c7515dd815afa6f76d30a0a92776",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG80KHP3-V340x-1408-0624.bin",
+   "bytes": 300032,
+   "sha256": "5ac8ff71c1a35248fdd8ea89bf3afe5a4468485e618f72b10946769d4bd6fff1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG80KHP3-V340x-1409-0703.bin",
+   "bytes": 302080,
+   "sha256": "7010f8763405332dd51b5008845e8a1b7ac008ecab5e7d82d402da5e9c094260",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG80KHP3-V340x-1421-1219.bin",
+   "bytes": 313344,
+   "sha256": "8c9958dbba1bbd481e8ddc9d72a85130a83f2426d651c29e1ccc0a81bd219bf5",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/HV/MCU2_SG80KHP3-V340x-1447-0921.bin",
+   "bytes": 319488,
+   "sha256": "1df74b3f88dab902b00d44631d2ed7256384d5339fbbca6228c7940ecf8615ac",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1121-0903.bin",
+   "bytes": 232448,
+   "sha256": "9f5bf8a960887519cdb843d30c437133d9068835e377894114e6cce4ec37ec11",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1123-1013.bin",
+   "bytes": 250880,
+   "sha256": "5c76ab5ca189ac5ca1644288b19a3c3f7fb25080f460c51bab837a07413d2b29",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1123-1026.bin",
+   "bytes": 233472,
+   "sha256": "c58a269d48f0a820fa922941415fbb118059cb0e399304ff2c22a4a649cd8732",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1127-230103.bin",
+   "bytes": 253952,
+   "sha256": "16a1b12b2e054f8905b375c2781145c8a4563f56feeeb48c43aadc743d37960d",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1128-230201.bin",
+   "bytes": 254976,
+   "sha256": "b8dab73328050731997660a510cdfe830d292ce5777890254127b0f3ac9e97cf",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1128.bin",
+   "bytes": 254976,
+   "sha256": "b8dab73328050731997660a510cdfe830d292ce5777890254127b0f3ac9e97cf",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1131-0414.bin",
+   "bytes": 258048,
+   "sha256": "7bb80be6e5221b698ebdb0e15481af8d7c34e0c1cc94cf3387e0e28cdec536cd",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1132-0513.bin",
+   "bytes": 259072,
+   "sha256": "dec6504f05c40f401d29648dc61581b52ae166380ca4304ccbf4ec98ce707f21",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1135-0609.bin",
+   "bytes": 259072,
+   "sha256": "ae7c29d1fce37a8b049b228ad9917a34e77d326a03f1aaa9e3d0ca8a466bb4c7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1137-0710.bin",
+   "bytes": 260096,
+   "sha256": "3de2e092b38efcd3aeab53396b23a2d30e3e2c821c37e5a291be7ebf879812b2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1139-0814.bin",
+   "bytes": 261120,
+   "sha256": "37f65e1e4b0d43faed59e7a03085d239bbfa54b95afa9d871f11e755151e2a6c",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1140-0824.bin",
+   "bytes": 261120,
+   "sha256": "7e3f547b1f6120e8748aa9b3b6e84999123f042fd75f314d6036a938a8e546ec",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1140-R25-1007.bin",
+   "bytes": 261120,
+   "sha256": "923283c554610b5ab5d5bf94261f23a77503404834886480760b9d2563df9a13",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1122.bin",
+   "bytes": 267264,
+   "sha256": "7e161ce9a9c3ac2838bbdc5aa6d885f391f661ce87e5683b1bb720af5e815f09",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1144-1808.bin",
+   "bytes": 261120,
+   "sha256": "7a8974698349cb82bfbc489ac304e7321b77e3700f35979a502a43e33ea6b52c",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1145-R25-0126.bin",
+   "bytes": 261120,
+   "sha256": "baed18c58f96a9f68accd2c264152dc9a98fd6199ef1e016e6fe7bc101a084a3",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1146-0509.bin",
+   "bytes": 274432,
+   "sha256": "c8cd4021bbe8122566c31f71822b6afd99815777cfe2375b1da2455fc98b6212",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1146-0528.bin",
+   "bytes": 274432,
+   "sha256": "132ba9d708f9fc6292dc9753ee1f7c1d3c01ab92bf4a8f26bfebc5e12f3cc121",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1147-0614_054417.bin",
+   "bytes": 274432,
+   "sha256": "741ed6e733d17f2f74755e1c57d47b1671adde16b7ac360b9c05488754facf64",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1147-R25-0302.bin",
+   "bytes": 261120,
+   "sha256": "016d417e272790f12c4287bc8770a00c4d3d7943580afc5cf788f2fa759a6c30",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1148-1150R25.bin",
+   "bytes": 274432,
+   "sha256": "43df3271a3cd2695e899de25739a751113ef7a250958a0186ee954dacf66e9c7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1150-1127.bin",
+   "bytes": 289792,
+   "sha256": "426c187bbfb84e861c9e14c73952628ce8127a4f96d7c4a36b844f70cd8cf464",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1150-R25-0312.bin",
+   "bytes": 262144,
+   "sha256": "bbb283c5ee007673059c2ab2edca19e7d591ecc9cfc2958e41d21275acb68c26",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1150R25-0322.bin",
+   "bytes": 292864,
+   "sha256": "51c7118651c955ce180381efb8d77eb27affb687dbc003da9dc236f0ede61924",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1151-1220.bin",
+   "bytes": 289792,
+   "sha256": "96338f74efadeb15dcdf8a2bf74e6b1e44bc7e9bb634a0de5747240e51261444",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1170-0322.bin",
+   "bytes": 292864,
+   "sha256": "21c3472704c1b0ac0abb597d595c7d062de69f8bd7ebc8952ace7cd22c7fcd4e",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1172-0408.bin",
+   "bytes": 294912,
+   "sha256": "e6ccc5bd0582ccf8cdd70cb858b5517342012400128af16dcc2eee5d4b531c49",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1172-Austria-0408.bin",
+   "bytes": 294912,
+   "sha256": "e6ccc5bd0582ccf8cdd70cb858b5517342012400128af16dcc2eee5d4b531c49",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1174-0716.bin",
+   "bytes": 297984,
+   "sha256": "d1c8955a851d59ea5e4e3ca5e146e73f27f02e9edcbdb427971ab1f0c5963381",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1175-1127.bin",
+   "bytes": 306176,
+   "sha256": "0cee626529b3bdb850af3c7891066924b4505bb066b072f82f9bbd05c811eb8b",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1183-0612.bin",
+   "bytes": 318464,
+   "sha256": "59d9c10c4f1d44fa5ba621446b64834f353a0b79963d0e199b7ad44afec27630",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1184-0627.bin",
+   "bytes": 318464,
+   "sha256": "c983bd0dfbe8ccb5b50a42b4c30d1a01928116241f87ac45581a564d10e54bf2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1185-0923.bin",
+   "bytes": 318464,
+   "sha256": "50dded17815c47927ede1e47528994f9d4d678ed7f3da07ed1ac96eec7403e6d",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1186-1207.bin",
+   "bytes": 318464,
+   "sha256": "427c62af48181b1c9aafb6e32bc8eeb890fadf14bffc9e5ddecf42d812ddf0a2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Controller/3PH/LV/MCU2_SG12KLP3-V200x-1190-0930.bin",
+   "bytes": 317440,
+   "sha256": "29ff2c60e95f67077ad7a1af878399f7e1f7987bf29944d3301f91bdfd9fba59",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Deye Logger/Wifi/DYDA_WiBLE_1.6.2_crypt.bin",
+   "bytes": 1282976,
+   "sha256": "f4595b8af1dd8c9b936a2625a574d3e58aff3c5ca073c60dadff7418c9bc2fe3",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Deye Logger/Wifi/DYDA_WiBLE_1.7.1_crypt.bin",
+   "bytes": 1406816,
+   "sha256": "007a5110f256997f48aa08808ca2991945575784de611e8e06f414a3fb4e63fc",
+   "footer": "no-footer"
+  },
+  {
+   "path": "EV Charger/3PH/Controller/MCU9_EV_C020_EU_3_26.bin",
+   "bytes": 121856,
+   "sha256": "427df4ac628250c795b5e73151885c7a650da9d6849e1d16d8b740d8b4688e6e",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "EV Charger/3PH/Controller/MCU9_EV_C022_EU_07_09.bin",
+   "bytes": 123904,
+   "sha256": "7eb1b5de299822892b707b71d77c9d5d6690b57041cf90ec3c487bca601225b9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "EV Charger/3PH/Controller/MCU9_EV_C023_EU_11_13.bin",
+   "bytes": 124928,
+   "sha256": "ff3cec0c6e8e986da40014d395afb7b97132e4ab47c2add8cb900ba89ddaae19",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "EV Charger/3PH/Logger/MW4_01_5429_SS_04_00.00.00.0B-u.bin",
+   "bytes": 602451,
+   "sha256": "d51c4c915f20bf7666ea7cf466f4f97d2f66c39f63d134983367c38af3fc586d",
+   "footer": "no-footer"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C36D-CK.bin",
+   "bytes": 459776,
+   "sha256": "aaf77f8c205d5d34d02fc3d3376c460a3089243be62c12ed4f88ef04c3047e9f",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C36F-CK.bin",
+   "bytes": 460800,
+   "sha256": "c2533969f5b2cda2f62e7b8bf2c18c69b2362c953ee18ec5ad18cd617e65aef4",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C370-CK.bin",
+   "bytes": 467968,
+   "sha256": "b36218ae07afb85ec22957072c8d49b55fe6e3e3e8ea9a344125ff68fc61c6f7",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C372-CK.bin",
+   "bytes": 470016,
+   "sha256": "f70fa648eb98a9997756794a7937d1217816a99ab5a6f303b3ef2f65baf925c8",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C377-Lora5-CK.bin",
+   "bytes": 471040,
+   "sha256": "b1ccf333ed3de3fa9d0d60b81c172d88d082ee58128d3eb134a58035ba8066ec",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C379-CK.bin",
+   "bytes": 468992,
+   "sha256": "608872657adbd791e404dc54ebf6ff3115ab6990eda25e3292481d55370dd997",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C37B-LoraNEW1-CK.bin",
+   "bytes": 472064,
+   "sha256": "d71f657c860f774e05ddc0333911042a6719a6187dd49b341b26d7b34ed9310c",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C37E-Lora-0916-CK.bin",
+   "bytes": 470016,
+   "sha256": "0917612c1f6663067fa697a033e536367a328a3d80da43583ca6963e5ee2c078",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C384-LoraNEW14-CK.bin",
+   "bytes": 475136,
+   "sha256": "7f2e82461e41c17e73f5c40b0c057013eba6ddf5f5f7249b10fb20c555771b60",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C384-LoraNEW7-CK.bin",
+   "bytes": 475136,
+   "sha256": "4af78001521bca26e901401adb79d5918241e49636359bf6090e0f85a7e2d8e1",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C386-LoraNEW-0928-CK(16).bin",
+   "bytes": 468992,
+   "sha256": "1a1a9477f78dd6e965cecdf107dcb58f1576cafda54f070b0f02b5609d536791",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C386-LoraNEW-0928-CK.bin",
+   "bytes": 473088,
+   "sha256": "d3f2aedfb57f118bbb8b82c79a79f88211df153b9e5261a064c894ed180cf505",
+   "footer": "no-footer"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C387-CK.bin",
+   "bytes": 470016,
+   "sha256": "f696aff670af299f4d9d8af7f9d3cbbcb8c6079972f450437d2085cf96802b16",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0000-C3A6-CK.bin",
+   "bytes": 472064,
+   "sha256": "7308d72e2cf656b4a02607f0edb539051e8ea31939413f2960cb73181792c556",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver0003-C371-CK.bin",
+   "bytes": 463872,
+   "sha256": "05e2c131ff9386750f9c85441c93f3479f30581c87ef04d235fa9b43a86e2670",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver1001-C049-CK6-2Pn.bin",
+   "bytes": 438272,
+   "sha256": "d16dc2a2b36f1b63faae0718f6287ae842a4061df76e43c98a37d84a1d9efe32",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1-SG-Ver1001-C059.bin",
+   "bytes": 450560,
+   "sha256": "4bbbeb2d6d61928c1bd5b3ad1f9d1d5ecf2f213b1bc80270be5916278430492f",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/1PH/LV/MCU1SGVer0000C37BLoraNEW1CK1_176346574395987.bin",
+   "bytes": 472064,
+   "sha256": "d71f657c860f774e05ddc0333911042a6719a6187dd49b341b26d7b34ed9310c",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C027-CK.bin",
+   "bytes": 416768,
+   "sha256": "d790938d380587a764f40c428313c68647ef0d99b343306525f5a311a3d34452",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C032-CK.bin",
+   "bytes": 424960,
+   "sha256": "41d53f2a05af92ff98a43c762d9abf20e18a8ac3467f07644bf0bf9984b97dce",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C035-CK.bin",
+   "bytes": 425984,
+   "sha256": "44cfab519a66b1c201f9f05a66b593db83e0f65426bbba7cf27c1c6ec67933f2",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C03E-CK-Released.bin",
+   "bytes": 442368,
+   "sha256": "d86b562d64921b74a63e91ac19ee314f0f20d198de2d03699f0c84de62150a6a",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C03F-T6-CK.bin",
+   "bytes": 437248,
+   "sha256": "b33ed05d470f7fe15f75bedd69c76335803f648e649f3910e56a7ef1a622dae1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C040-T3-CK.bin",
+   "bytes": 437248,
+   "sha256": "9761c06cc3ca0491cf6df988281b429b3207807bf120ea8b9f362db17ddfe308",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C048-0804-CK.bin",
+   "bytes": 446464,
+   "sha256": "04c26f7fab44be0291161e1083044b7e0f03e053073e8c391de6f893bb8cafd9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-3PHV-Ver2001-C050-CK2.bin",
+   "bytes": 471040,
+   "sha256": "a1c8a388b0793a8cb2d2839d4668e6ac8ecd4f99876614025d24267e67b9d7cd",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PH-Ver200C-C03D-0901-CK.bin",
+   "bytes": 1828864,
+   "sha256": "23568d4186434fd44d46d7dca1b4d2d97d84d8f17bf9e67101750f058273e0c1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PHV-Ver2001-C046-CK.bin",
+   "bytes": 445440,
+   "sha256": "8684488bc8577fe69f1f8ca43e6dce9ef967d87f4a516402f19c5cca95c90621",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PHV-Ver2001-C04D-1205-CK.bin",
+   "bytes": 450560,
+   "sha256": "2a273dac8d58dc45ff4c16a87b7527dd34d818f3774e1de5229caf64bbcc39ca",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PHV-Ver2001-C051-T1-CK.bin",
+   "bytes": 452608,
+   "sha256": "ee909838e1a776587a2f3ad60e92a7bb1a5a96eb36ec6e06e104c41bc97ebd22",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PHV-Ver2001-C053-0907-CK.bin",
+   "bytes": 464896,
+   "sha256": "9e4829b12e5e12a3b6e9140584bbdcac59158fb723354d275a7b23ffb575fe04",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-3PHV-Ver2001-C054-1023-CK.bin",
+   "bytes": 465920,
+   "sha256": "5673bd0035af0abdaabed5412ffed595d4599c9b85ed728630b4308605f65e20",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/HV/MCU1-SG-Ver0000-C36E-CK.bin",
+   "bytes": 460800,
+   "sha256": "f96323d45dbbd325f3f968a24896fce1b8c54426386d772285f71158ea915689",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C02F-CK.bin",
+   "bytes": 406528,
+   "sha256": "8b68100ee48129fa11f7297dff6d7e81f5edbde40c4a836b05b57067dc7e9358",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C030-CK.bin",
+   "bytes": 428032,
+   "sha256": "09f4a8930672c2dc11cbbd73fe9234e8c9178474a289837219441f073e9a0f60",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C031-CK.bin",
+   "bytes": 435200,
+   "sha256": "7d05582c71ed320ac6c25bb131fa2b5e8f9ff4422319f580f3127c06d5c56884",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C032-CK.bin",
+   "bytes": 436224,
+   "sha256": "b433a73ce73612dc8a68cff2a7b4ecc60e77e245deb36cf99bb6c2e6eefa289d",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C034-CK.bin",
+   "bytes": 443392,
+   "sha256": "56c7eb0a9c9215c6d4e28c7e948a15d79cc1b73555fd476ce4e8556c769adb24",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C037-CK.bin",
+   "bytes": 445440,
+   "sha256": "d68e414b1abc15bbe2858fd2841c569e76bf0b379c67a35c94215ffe18c4c72e",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C038-CK.bin",
+   "bytes": 429056,
+   "sha256": "5eebf51668fe758e969cc1e43bf198b40394991919f27d97d1f354c69449d190",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C03B-CK.bin",
+   "bytes": 431104,
+   "sha256": "556be4fdb8c95c36bf7271d7b098dfc68fbf1d8001b86dc9364220879f6b96a1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C03E-CK.bin",
+   "bytes": 431104,
+   "sha256": "03e644783cd81c6655e2c918f5a506683c7e121cc92ef815a96b53b37e3b6daf",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C03F-CK.bin",
+   "bytes": 431104,
+   "sha256": "63bd34bac9483ffee4434f1b4dc7afd6a22e2f05a62070c05514a30b900d0104",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C040-CK.bin",
+   "bytes": 432128,
+   "sha256": "8a7c9d6698f63552d79994c38283ca4f047143b43ca5e0372d80f4735681f5b7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C041-CK.bin",
+   "bytes": 433152,
+   "sha256": "4b53331bc1b6cd7674573cfcdf27adbf914a8a1f0ac3457f7b1d4ae8adaf403d",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C042.bin",
+   "bytes": 433152,
+   "sha256": "791e99aa702fe5f9c6399c54f0479b8ff864b3373707a4414b61b85d184bed84",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C043-CK.bin",
+   "bytes": 433152,
+   "sha256": "73580f60622691a98af3f9f8b68194a97dafa7fe23af95c867e9fca1b98a232f",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C044-CK.bin",
+   "bytes": 434176,
+   "sha256": "59ccc904d43a66020c02b5b6eb61289ffb81cd4e52e63373fc97290fa260bbc7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C04B-CK.bin",
+   "bytes": 444416,
+   "sha256": "87e32bfd131a6e1edd65589b5b58e81adb067afe5805ef83b0191074c2d3864b",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C04D-CK.bin",
+   "bytes": 443392,
+   "sha256": "365bff14f4dc59d6bb17b96e063cd5e41cc9cf21e7ede74361c2cc91e2f73bb8",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C04E-CK.bin",
+   "bytes": 444416,
+   "sha256": "df66032f6eaeca8e0dcd8280f8920aa8128cefaa5fc2b40be9676ae1fcc0d945",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C04F-CK.bin",
+   "bytes": 444416,
+   "sha256": "bd3f6b84189ffc8479095a25453a2018c7f155304849e47780ac759f6b7dc7fe",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C050-CK.bin",
+   "bytes": 444416,
+   "sha256": "00a48854fc846d94ca6da2c796b8f29c4d1bb9a12e9e863553ed9fb2729f7bb6",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C051-CK.bin",
+   "bytes": 444416,
+   "sha256": "6641ad5864c41a041f80524a1ec6df9b07bb67accdc73de6265affb2556b6573",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C054.bin",
+   "bytes": 445440,
+   "sha256": "467eb35bbe62e72fedaa98e02c8dea23baa9b312bae74bad5c485fc39f82fa87",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C05E-T1-CK.bin",
+   "bytes": 453632,
+   "sha256": "191be92c71b7aeecca16bed7f062a6fc9659de083e9ec3ea3ee128e45445bdff",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-3PLV-Ver1001-C05F-P1-CK.bin",
+   "bytes": 461824,
+   "sha256": "554734898bf66a2e597e4457421fb8e1773c3dbf27f44563c0f28a3fe46fafbe",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-3PL-Ver1001-C062-1201-CK.bin",
+   "bytes": 460800,
+   "sha256": "712140c5b4365781f12c9a115f417a8a7a9682316ddeec89b6e2c91f662e1d87",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C03C-CK.bin",
+   "bytes": 431104,
+   "sha256": "dab3a0b77f16d77de048afa6ff0eb0ad9054eda56674e928f267af23c41972f3",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C03E-CK.bin",
+   "bytes": 431104,
+   "sha256": "841f5cdaa91cea698e3e5331a070b9b4ad218f9da33c2595b5563575769f2e2e",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C042-CK.bin",
+   "bytes": 443392,
+   "sha256": "6a258cd84d45229e174d315ce5bb6f0bd5ec90fc2adbfe98bfc9f06c45a6cd4e",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C047-CK.bin",
+   "bytes": 442368,
+   "sha256": "9ddb43ac444fcd8192f81c706b494fe59e7c9a6ce7fd8280801925c23fbd214f",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C048-CK.bin",
+   "bytes": 438272,
+   "sha256": "47858c234b3648068d205fe663ba010b69fc7129cd3e8d19154456593222f9ba",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C049-CK3.bin",
+   "bytes": 438272,
+   "sha256": "68040bf21c00f85a5b3b333896a885a5829d72621d99a4211833cbecb646474a",
+   "footer": "crc-ok-padded"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C059.bin",
+   "bytes": 450560,
+   "sha256": "4bbbeb2d6d61928c1bd5b3ad1f9d1d5ecf2f213b1bc80270be5916278430492f",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C05A.bin",
+   "bytes": 450560,
+   "sha256": "4a391808b3ffaf2ab504cc140df829debaac206c72d93ebc6f788caf8a6579a3",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C060_0918-CK(3).bin",
+   "bytes": 460800,
+   "sha256": "62ff2f7aabed6afc15ce974fb6b18ac9ca0788a6bc1809639a5d8b83e1e2e54f",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C070-CK6.bin",
+   "bytes": 471040,
+   "sha256": "8bc34bd5847cf119ae32c041543528425ae0d4677aae50c0cea1e7a1a49cfc7f",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C071-1-CK.bin",
+   "bytes": 475136,
+   "sha256": "6ed5418eb9cf6c97c9152b41f59c37ebee89c9efbbc048c3d108f0492ea88b70",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C072-P0-CK.bin",
+   "bytes": 471040,
+   "sha256": "9ec27208b8d85331c40b1f80e6bee59f66b4662d6eb782b0af661bef23293fa1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C073-P1-CK.bin",
+   "bytes": 465920,
+   "sha256": "3398142139275328372241ddb5d041d463c75752bc810a701a5b987c2462124d",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HMI/3PH/LV/MCU1-SG-Ver1001-C0A7-CK.bin",
+   "bytes": 435200,
+   "sha256": "12a0e59723d5cc605e334d37518ef3273bc5df78e41285d1bde72eb9ea203309",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/HVCUE1625304N02_1006.bin",
+   "bytes": 370688,
+   "sha256": "2ae7e9c149438540b1328899247541f9d1dfbe63a6012b77834543011fe75282",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/HVCUE1625C16N01_5003.bin",
+   "bytes": 350208,
+   "sha256": "a744559a1c68900df9d20cd56b79ac547778310cb4548fa193b0a4c677de1baf",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/HVCUE3223712CH1.bin",
+   "bytes": 311296,
+   "sha256": "2b949b85b7657c50ac30a5f847e40e93f799c22a2f632c791d38adf8ae790287",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/HVCUE3225304N02_2006.bin",
+   "bytes": 369664,
+   "sha256": "6bf53b045a5fe671200809e751d093db67a263b91d008333cb9e474f6a8170eb",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/MCU3_HVCUE1623B20N02_1004.bin",
+   "bytes": 338944,
+   "sha256": "52b7776a23af99164ccf76fdfb040e4e45fae9ed54194af19df1f0965cb4bffc",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/MCU3_HVCUE1625304N02_1006_TP.bin",
+   "bytes": 370688,
+   "sha256": "2ae7e9c149438540b1328899247541f9d1dfbe63a6012b77834543011fe75282",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/MCU3_HVCUE1626107N01_1007.bin",
+   "bytes": 371712,
+   "sha256": "cc1637bee4a196caec5dc5a3c54c1128595488c64ebf0753acd5ff39c4e2d6da",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "HV Deye Akku/MCU3_HVCUE3226117N01_4004_TP.bin",
+   "bytes": 351232,
+   "sha256": "fedc696997f34ff54da3fbaafd26fb2d8828018ae94a0c887d1d3546836d5250",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/LVESS0224626V02_20D8.bin",
+   "bytes": 245760,
+   "sha256": "52e96eb00274a09be4dfd6ad7b121692858bf11ac1ea1552808aa77d15d35ff1",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/LVESS0224C24N01_200B.bin",
+   "bytes": 254976,
+   "sha256": "850e9f4bd5feebddb8d18f27ed22603da3b2bc31ae7d694f1473b64d679222af",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/LVESS0225313N01_200C.bin",
+   "bytes": 257024,
+   "sha256": "ecc97ca30a4553c099b9fe5d0b93e352060d1e54d8e8c68565cd1b7834e2a840",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/LVESS0324A29N01_3008.bin",
+   "bytes": 263168,
+   "sha256": "c305752d74e1f16ab982141ad2fe9c1a961cf5f23c1b7a6f0d8b16b6e6e22019",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/LVESS0424C09N02_4004.bin",
+   "bytes": 247808,
+   "sha256": "a421e5a6770988d239bfd70453621905bc5376062c7ae919963b1f44d51a2d2e",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0224109N01_2008.bin",
+   "bytes": 243712,
+   "sha256": "cb04cf63815f02a54f9d197e6e4366ee1478105b3c7832454fdfde328e6349f9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0224A12Z02_20AA.bin",
+   "bytes": 250880,
+   "sha256": "d20f49c2784b06c6aeb34b9bba18e00144e548a88d5ab7f747ffeaf5d9faaf6b",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0225702N01_200D.bin",
+   "bytes": 261120,
+   "sha256": "82846ae35087ef9a0489fcde75ee77063a26a95db03bdb64c6c6ea18cdae54c7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0323B02N02_3006.bin",
+   "bytes": 247808,
+   "sha256": "db76ee421406403b5f80b6a848ab1e64beb1aeba9de0dcef92518c19d31a3e18",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0324626N02_3007.bin",
+   "bytes": 257024,
+   "sha256": "eb3128b5e88b82bbb5fda358831d4b629bf30f895e79a92f19566a2d529eafb9",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "LV Deye Akku/MCU3_LVESS0326414N01_300C.bin",
+   "bytes": 278528,
+   "sha256": "2302a45c87b1ba038c534b81d13554d944a0df32a0321d020f946163c517b1f7",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Smart Tx/MCU9_Smart_Tx_C169_EU.bin",
+   "bytes": 97280,
+   "sha256": "3aa4774ef2e1374867cf17356c32bb9f9064b34d1429eb6edb8fb9c7e8944c0c",
+   "footer": "crc-ok"
+  },
+  {
+   "path": "Solarmann Logger/LAN/ME_0E_5406_4.0A.bin",
+   "bytes": 362596,
+   "sha256": "3505012ee344888d042341fd284bc4cce56c304d7c0cfa351b8d80f76782ccc7",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/LAN/ME_0E_5406_4.0C.bin",
+   "bytes": 409600,
+   "sha256": "bf1e61694b7410d5a56fdd56d569be58656a4537cf6be64250c003a67e2ce411",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/LAN/ME_0E_5406_4.0E_UPGARDE(2).bin",
+   "bytes": 409600,
+   "sha256": "3680506078541109f9e6c3ad7e155ec01923aadf3d0ec54e2cc69dc50769a543",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/LSW3/LSW3_32U_5406_1.07.bin",
+   "bytes": 402976,
+   "sha256": "1395da99119f2dab734ea87319cd79b3badd733daf6df6a4bd100c887ee4c953",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/LSW3/LSW3_32U_5406_1.0B.bin",
+   "bytes": 402790,
+   "sha256": "b436ac3bfc9c4134e5c0548e75177b5ce3b249e6470b6a4400e66557b322d765",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/LSW3/LSW3_32_5406_SS_04_00.00.00.07_u.bin",
+   "bytes": 479505,
+   "sha256": "df969c8f394e3f629871b642f106de29d8dbd850f0b0a0d50e362971ac394c48",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/LSW3/LSW3_32_5406_SS_04_00.00.00.0B_u.bin",
+   "bytes": 478480,
+   "sha256": "8f9ba205f7c4f089a4a53ae127dad5dde3db2264045b47d78d156dcbf3936f37",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/LSW5/LSW5_32_5406_SS_04_00.00.00.11-u.bin",
+   "bytes": 615665,
+   "sha256": "8054270242a8886c40711e04f85a0afb371661ee1aef8f966e9e8dca4daeac3e",
+   "footer": "no-footer"
+  },
+  {
+   "path": "Solarmann Logger/WIFI/Webpage/lpb_web_PT1.0.25.bin",
+   "bytes": 200276,
+   "sha256": "5ef605b7ae96718d385002863a3e62b49de4e10d6defde80e68f1f73d090e941",
+   "footer": "no-footer"
+  }
+ ]
+}

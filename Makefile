@@ -1,4 +1,4 @@
-.PHONY: all research verify-profile build test verify audit
+.PHONY: all research deye verify-profile build test verify audit
 CFLAGS = -std=c99 -Wall -Wextra -Werror -O2
 
 all: test
@@ -15,7 +15,12 @@ verify-profile: research
 build:
 	node tools/build.cjs
 
-test: research
+deye:
+	mkdir -p dist
+	$(CC) $(CFLAGS) research/deye/footer.c -o dist/footer
+	./dist/footer --vectors >/dev/null
+
+test: research deye
 	node tests/hesp/profile.cjs
 	python3 -B tests/records.py
 	$(CC) $(CFLAGS) tests/settings.c src/settings/settings.c -o dist/settings-test

@@ -8,7 +8,7 @@
 
 ## How the research works
 
-1. **Decompile privately.** The [recovery tools](docs/recovery.md) take your own authorized firmware and split it into assembly, startup records and data. They then reassemble these and compare the rebuild with the original, byte for byte. All six SRNE programs rebuild byte-identically. This output stays on your machine and is never published.
+1. **Decompile privately.** The [recovery tools](docs/recovery.md) take your own local firmware and split it into assembly, startup records and data. They then reassemble these and compare the rebuild with the original, byte for byte. All six SRNE programs rebuild byte-identically. This output stays on your machine and is never published.
 2. **Reimplement in a clean room.** From the documented behavior we write new C that contains no vendor code, and publish it here under the MIT license. For example, [profile.c](research/hesp/profile.c) reimplements the 8.33 grid profile handler.
 3. **Test against the original.** An instruction interpreter runs the original routine locally on the same inputs as the clean-room code and compares the results. The grid profile handler matches on 396 cases per release, and the broader settings model on 57,456.
 4. **Record what is still unknown.** Byte coverage shows that a rebuild reproduces the input. It does not show that every instruction is understood. Unresolved behavior goes in the [open questions](docs/architecture.md#open-research-questions).
@@ -25,6 +25,16 @@ The first family under investigation is **SRNE HESP**. Each release contains a m
 | `hesp-833` | 8.33.110 | 1.09 | 5.34.16 | 3 of 3 byte-identical |
 
 The reconstruction preserves unclassified bytes alongside assembled instructions and decoded startup records. A byte match confirms that the reconstruction reproduces the input. The original high-level source, symbols and hardware calibration remain unavailable. Conflicting model identifiers in the second package also leave its exact board revision open.
+
+A second family, **Deye**, is under survey. The [Deye report](research/deye/README.md) inventories a public firmware archive, verifies its update-container format, and identifies the processor of each image class. The model names below are the archive's own labels; **no image was tested on hardware, and a label does not establish that a file runs on, or is safe for, a given unit.**
+
+| Archive label | Main controller `MCU2` | Display `MCU1` | Verified processor |
+|---|---|---|---|
+| SG12KLP3 (3-phase LV) | `V200x`, 33 releases | `C0xx` | Controller: TI C28x · HMI: ARM Cortex-M |
+| SG15KHP3 / SG50KHP3 / SG80KHP3 (3-phase HV) | `V300x` / `V310x` / `V340x` | `C0xx` | Controller: TI C28x |
+| Single-phase LV | `MCU2_…`, 16 images | — | C28x instructions; load base unresolved |
+
+The Deye controllers share the TI C28x core and boot layout with SRNE HESP, so the recovery tooling transfers; the ARM display and the CRC-32 update container do not. Clean-room recovery of a Deye controller behavior is the next step.
 
 ## Case study · Grid profile selection
 

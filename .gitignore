@@ -17,7 +17,10 @@
 !/docs/recovery.md
 !/docs/testing.md
 !/models/equipment-room.html
+!/profiles/deye.json
 !/profiles/hesp.json
+!/research/deye/README.md
+!/research/deye/footer.c
 !/research/hesp/README.md
 !/research/hesp/profile.c
 !/src/catalog.js

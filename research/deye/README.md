@@ -1,0 +1,86 @@
+# Deye · firmware family survey
+
+[Project](../../README.md) · [SRNE HESP study](../hesp/README.md) · [Footer checker](footer.c) · [Fingerprints](../../profiles/deye.json)
+
+**Question.** What does the public Deye firmware archive contain, on which processors do the images run, and what — if anything — is structurally shared with the SRNE HESP family?
+
+This page records a first pass: an inventory, an independently verified update-container format, and the processor architecture of each image class. Deeper behavior recovery (Modbus dispatch, settings, grid-standard selection) is an open task below.
+
+## Provenance and authorization
+
+The files were studied from the third-party archive [`Mights001/DeyeFirmware`](https://github.com/Mights001/DeyeFirmware) at commit `a97c3d2`. That archive carries **no license** and its own README states it is unofficial and not authorized by Deye. The project maintainer analyzes these images as the owner of Deye equipment, working from a copy the archive made public; redistribution rights for the firmware itself are unresolved. Accordingly this repository contains **no firmware bytes, disassembly, or decoded tables** — only SHA-256 fingerprints, short version and model labels copied from the archive, an independently authored container check, and our own observations. The labels are the archive's; they do not establish what hardware an image runs on.
+
+> Loading firmware intended for a different model or hardware revision can destroy an inverter and is a safety hazard on a grid-tied unit. Nothing here was tested on hardware, and nothing in this repository is a replacement firmware image.
+
+## Inventory
+
+186 `.bin` images, grouped by the archive's own folders. Component roles are read from the folder and filename convention `MCU2_…` (main controller) and `MCU1-…` (HMI/display). Fingerprints for every file are in [`profiles/deye.json`](../../profiles/deye.json).
+
+| Archive class | Images | Role | Processor (this study) |
+|---|---:|---|---|
+| Controller / 3PH / LV | 38 (33 distinct) | Main controller `MCU2`, labeled **SG12KLP3** `V200x` | **TI C28x** — verified |
+| Controller / 3PH / HV | 28 | Main controller `MCU2`, labeled **SG15KHP3** `V300x`, **SG50KHP3** `V310x`, **SG80KHP3** `V340x` | **TI C28x** — verified on SG15KHP3 |
+| Controller / 1PH / LV | 16 | Main controller `MCU2`, single-phase | C28x instructions present; load base unresolved |
+| HMI | 72 | Display/UI `MCU1`, `C0xx` | **ARM Cortex-M** (STM32-class) — verified |
+| HV / LV Deye Akku | 19 | Battery BMS | not yet classified |
+| EV Charger, Smart Tx, loggers | 16 | Peripheral / connectivity | not yet classified |
+
+The SG12KLP3 low-voltage controller is the most represented program (33 distinct releases, `V200x-1121` through `-1184`) and is the focus of the controller work below. Two labeled releases are byte-identical to another in the set (`1128` ≡ `1128-230201`; `1172` ≡ `1172-Austria`), confirmed by SHA-256.
+
+## Update container (verified)
+
+**Observed.** Controller, HMI, battery, EV-charger and Smart Tx images end in an 11-byte footer: three descriptor bytes, a 32-bit big-endian length `L`, and a 32-bit big-endian CRC-32 (standard reflected polynomial `0xEDB88320`) computed over the first `L` bytes. The CRC was recomputed independently for every image.
+
+| Class | Footer CRC matches | Notes |
+|---|---|---|
+| Controllers (all phases) | 79 / 79 | On 3PH HV, the first descriptor byte is `0x30`/`0x31`/`0x34`, aligning with the `V300x`/`V310x`/`V340x` labels (inferred). |
+| HMI | 71 / 72 | `C386-LoraNEW-0928-CK` does not use this layout. |
+| Battery, EV charger, Smart Tx | matches | — |
+| Loggers / Wi-Fi | — | Different layout; two `…_crypt.bin` images are encrypted. |
+
+A matching CRC is an **integrity** check over the payload, not a signature: it establishes neither publisher authenticity nor that an update would be accepted by a bootloader. The included [`footer.c`](footer.c) reports this footer for a local file and self-tests on synthetic data; it never writes or repairs an image.
+
+### Reproduce
+
+```sh
+make deye
+```
+
+This builds and runs the footer self-test (`footer --vectors`) with no vendor files. To inspect a local image you are authorized to analyze: `./dist/footer /path/to/image.bin`.
+
+## Controller (SG12KLP3, verified observations)
+
+All addresses are C28x **word** addresses; the image base word is `0x84000`, matching the SRNE convention.
+
+**Observed.** Each SG12KLP3 image begins at word `0x84000` with a long branch (`LB`) into a routine that is the canonical TI C28x boot sequence (`MOV @SP,#0xC000`, `SETC OBJMODE`, `CLRC AMODE`, `SETC M0M1MAP`, `SETFLG`, `MOVW DP,#0`…), i.e. `c_int00`. The SG15KHP3 high-voltage controller shows the same structure. This identifies the main controller as a TI C2000 (C28x) device, the same core family as the SRNE HESP main application.
+
+**Derived.** The labeled release number appears once in the image as a single little-endian word for most releases (e.g. `0x1175` in `…-1175-…`), sitting in startup data; the value `0x1150` also occurs incidentally elsewhere, so this is a weak identifier only.
+
+**Not established.** Exact chip part number and memory map, instruction/byte coverage, the Modbus register dispatch, the settings/EEPROM map, grid-standard selection, and fault logging. No clean-room reconstruction of a controller behavior has been produced yet.
+
+## HMI (verified observation)
+
+**Observed.** HMI (`MCU1`) images open with an ARM Cortex-M vector table: word 0 is an initial stack pointer in `0x2000_0000` SRAM, and the exception vectors point into `0x0800_0000` flash with the Thumb bit set (42 of the first 47 entries). The reset handler disassembles as valid Thumb-2.
+
+**What this contradicts.** The Deye HMI is **not** the DWIN T5L 8051 display used by SRNE HESP (whose `T5L51.bin` begins with an 8051 `LJMP`). The two families do not share a display subsystem, despite both being inverter HMIs.
+
+## Comparison with SRNE HESP
+
+| Aspect | SRNE HESP | Deye | Shared? |
+|---|---|---|---|
+| Main controller core | TI C28x (F28377S-labeled) | TI C28x | Yes (same core family) |
+| Image base word | `0x84000`, `c_int00` boot | `0x84000`, `c_int00` boot | Yes |
+| Display/HMI | DWIN T5L (8051) | ARM Cortex-M (STM32-class) | **No** |
+| Update container | not characterized here | 11-byte footer + CRC-32 | Deye-specific (so far) |
+
+The shared C28x core means the project's recovery tooling and the C28x analysis approach transfer to the Deye controllers. The display and update-container layers do not transfer.
+
+## Limits and open questions
+
+1. **Controller behavior.** Recover the Modbus register dispatch and settings map of one SG12KLP3 release, then reconstruct one handler as clean-room C with a test-vector comparison against the original instructions, as done for the SRNE E403 handler. Several archive notes describe grid-code and zero-export behavior that would make good targets, once located in code.
+2. **Cross-release.** With 33 distinct SG12KLP3 releases, a comparison in the style of the SRNE E403 study is feasible for any handler once identified.
+3. **1PH controllers.** Resolve the load base/entry; the reset branch target lies outside the image at the `0x84000` assumption.
+4. **HMI.** Identify the specific Cortex-M part and whether the `MCU1` `C0xx` versioning corresponds to the SG12KLP3 bundles the archive documents.
+5. **Battery/logger images.** Classify the BMS and logger architectures.
+
+The architecture claims here rest on boot-sequence and vector-table evidence and a community-made, unverified C28x disassembler; none is a substitute for bench measurement.
