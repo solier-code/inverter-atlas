@@ -26,7 +26,11 @@ The first family under investigation is **SRNE HESP**. Each release contains a m
 
 The reconstruction preserves unclassified bytes alongside assembled instructions and decoded startup records. A byte match confirms that the reconstruction reproduces the input. The original high-level source, symbols and hardware calibration remain unavailable. Conflicting model identifiers in the second package also leave its exact board revision open.
 
-A second family, **Deye**, is under survey. The [Deye report](research/deye/README.md) inventories a public firmware archive, verifies its update-container format, and identifies the processor of each image class. The model names below are the archive's own labels; **no image was tested on hardware, and a label does not establish that a file runs on, or is safe for, a given unit.**
+A second family, **Deye**, is under investigation. The [Deye report](research/deye/README.md) inventories a public firmware archive, verifies its update-container format, identifies the processor of each image class, and reconstructs its first controller behaviors. The model names below are the archive's own labels; **no image was tested on hardware, and a label does not establish that a file runs on, or is safe for, a given unit.**
+
+![Deye archive composition: of 186 firmware images, 79 are C28x controllers, 72 are ARM HMI displays, 19 are battery BMS images and 16 are peripheral or logger images.](docs/deye-banner.svg)
+
+**Status.** Verified: the update-container CRC-32, the SG12KLP3 grid-standard selector (clean-room C, 84/84 cases), and the Modbus RTU frame CRC-16 (64/64). Partly recovered: a contiguous writable-register block (holding registers 260–430). Open: the complete writable map, the per-standard parameter tables, the ARM HMI, and the single-phase controllers' load base.
 
 | Archive label | Main controller `MCU2` | Display `MCU1` | Verified processor |
 |---|---|---|---|

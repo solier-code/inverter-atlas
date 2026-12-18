@@ -93,7 +93,16 @@ How a Modbus holding-register write reaches storage, traced from the frame handl
 
 **Frame integrity — reconstructed and verified.** Every register read (function `0x03`) and write (`0x06`, `0x10`) frame is checked by the routine at word `0x09AB38`, a standard Modbus RTU CRC-16 (initial `0xFFFF`, reflected polynomial `0xA001`, no final inversion). A frame is accepted when the CRC taken over the frame including its two appended CRC bytes (low byte first) is zero. Reconstructed as [`modbus_crc.c`](modbus_crc.c) and checked against the original routine on a fail-closed emulator over **64 buffers** (plus the self-check frame), zero mismatches; it also reproduces the canonical check value `0x4B37` for `"123456789"`.
 
-**Address routing — characterized.** An accepted write carries a register address (assembled from two frame bytes) and a value. A long chain of range tests (`addr = base+offset; CMP #hi; CMP #lo`) routes the address to a parameter group; each group loads its current block (`PREAD` from flash into RAM), applies the new field, and hands it down. Out-of-range or interlocked addresses are ignored. The specific ranges are the Deye Modbus map and are not reproduced here.
+**Address routing — partly recovered.** An accepted write carries a register address (assembled from two frame bytes) and a value. A chain of range gates (`addr = base+offset; CMP #hi,HI→skip; CMP #lo,LOS→skip`) routes the address to a parameter group; each group loads its current block (`PREAD` from flash into RAM), applies the new field, and calls the field writer. One handler (word `0x08DB62`) gates a **contiguous writable block, holding registers 260–430 (`0x104`–`0x1AE`)**, in four adjacent field groups:
+
+| Group gate | Writable registers (inclusive) |
+|---|---|
+| `0x08DB62` | 260–310 (`0x104`–`0x136`) |
+| `0x08DB9F` | 311–336 (`0x137`–`0x150`) |
+| `0x08DBD3` | 337–350 (`0x151`–`0x15E`) |
+| `0x08DC0C` | 351–430 (`0x15F`–`0x1AE`) |
+
+These bounds are read directly from the `CMP` constants, so the block is reliable; the register numbers are the Deye Modbus map (interoperability data), while the per-field limit values applied inside each group are not reproduced. This is **one handler's band, not the complete writable map**: other registers are validated by different idioms (single compares, equality checks, table lookups), and a full per-address sweep by emulation was not achievable because the handler reads broad global state the fail-closed emulator cannot supply (it stops on the first unprovided global). Enumerating the remaining handlers is open.
 
 **Storage — characterized, not reconstructed.** The field writer at `0x09C446` (153 call sites) does not simply assign memory: it drives an I²C/SPI EEPROM through a device-command sequence (status-bit busy-wait on peripheral page `0x1CC`, device words such as `0x6620`/`0x6E20`) with read-back and a bounded retry. Because it depends on peripheral state, the emulator stops fail-closed inside it, so it is described rather than executed. The per-field limit values it enforces are vendor data and are kept private.
 
