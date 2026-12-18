@@ -1,6 +1,6 @@
 # Deye · firmware family
 
-[Project](../../README.md) · [SRNE HESP study](../hesp/README.md) · [Grid selection](grid_select.c) · [Footer checker](footer.c) · [Fingerprints](../../profiles/deye.json)
+[Project](../../README.md) · [SRNE HESP study](../hesp/README.md) · [Grid selection](grid_select.c) · [Modbus CRC](modbus_crc.c) · [Footer checker](footer.c) · [Fingerprints](../../profiles/deye.json)
 
 **Question.** What does the public Deye firmware archive contain, on which processors do the images run, what is structurally shared with the SRNE HESP family, and how does the main controller select its grid standard?
 
@@ -87,6 +87,22 @@ The per-standard threshold values (voltages, frequencies and trip times the init
 
 **Not established.** The per-standard parameter values, the names of the standards each id maps to (the archive's notes mention Austria OVE R25 and German VDE4105), persistence of the stored id, and the exact re-init guard. The bound for 1121, 1150 and 1183 is read from disassembly, not independently emulated.
 
+## Register-write path (SG12KLP3)
+
+How a Modbus holding-register write reaches storage, traced from the frame handler inward. One layer is reconstructed and verified; the rest is characterized but stateful.
+
+**Frame integrity — reconstructed and verified.** Every register read (function `0x03`) and write (`0x06`, `0x10`) frame is checked by the routine at word `0x09AB38`, a standard Modbus RTU CRC-16 (initial `0xFFFF`, reflected polynomial `0xA001`, no final inversion). A frame is accepted when the CRC taken over the frame including its two appended CRC bytes (low byte first) is zero. Reconstructed as [`modbus_crc.c`](modbus_crc.c) and checked against the original routine on a fail-closed emulator over **64 buffers** (plus the self-check frame), zero mismatches; it also reproduces the canonical check value `0x4B37` for `"123456789"`.
+
+**Address routing — characterized.** An accepted write carries a register address (assembled from two frame bytes) and a value. A long chain of range tests (`addr = base+offset; CMP #hi; CMP #lo`) routes the address to a parameter group; each group loads its current block (`PREAD` from flash into RAM), applies the new field, and hands it down. Out-of-range or interlocked addresses are ignored. The specific ranges are the Deye Modbus map and are not reproduced here.
+
+**Storage — characterized, not reconstructed.** The field writer at `0x09C446` (153 call sites) does not simply assign memory: it drives an I²C/SPI EEPROM through a device-command sequence (status-bit busy-wait on peripheral page `0x1CC`, device words such as `0x6620`/`0x6E20`) with read-back and a bounded retry. Because it depends on peripheral state, the emulator stops fail-closed inside it, so it is described rather than executed. The per-field limit values it enforces are vendor data and are kept private.
+
+### Reproduce
+
+`make deye` builds and runs `modbus_crc --vectors` (and the grid selector) with no vendor files. Checking the CRC against an original image is a private step: emulate `0x09AB38` with a buffer and length, as recorded above.
+
+**Not established.** The complete writable-address map, the per-field limits, which registers persist to EEPROM versus a RAM mirror, and the exact retry/verify policy of `0x09C446`.
+
 ## HMI (verified observation)
 
 **Observed.** HMI (`MCU1`) images open with an ARM Cortex-M vector table: word 0 is an initial stack pointer in `0x2000_0000` SRAM, and the exception vectors point into `0x0800_0000` flash with the Thumb bit set (42 of the first 47 entries). The reset handler disassembles as valid Thumb-2.
@@ -106,7 +122,7 @@ The shared C28x core means the project's recovery tooling and the C28x analysis 
 
 ## Limits and open questions
 
-1. **Controller behavior.** The grid-standard selector above is reconstructed; next is the Modbus register write path and the settings/EEPROM map, and the per-standard parameter tables (kept private) so a specific standard such as Austria R25 can be told from German VDE4105.
+1. **Controller behavior.** The grid-standard selector and the register-write frame CRC are reconstructed; next is the writable-address routing map and the EEPROM field writer's limit/retry policy (both characterized above), and the per-standard parameter tables (kept private) so a specific standard such as Austria R25 can be told from German VDE4105.
 2. **Cross-release.** Emulator-verify the selector bound for 1121, 1150 and 1183 (currently read from disassembly), and resolve the 1183 ambiguity, to confirm the accepted-range growth the way the SRNE E403 study did.
 3. **1PH controllers.** Resolve the load base/entry; the reset branch target lies outside the image at the `0x84000` assumption.
 4. **HMI.** Identify the specific Cortex-M part and whether the `MCU1` `C0xx` versioning corresponds to the SG12KLP3 bundles the archive documents.

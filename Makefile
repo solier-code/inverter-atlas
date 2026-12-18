@@ -21,6 +21,8 @@ deye:
 	./dist/footer --vectors >/dev/null
 	$(CC) $(CFLAGS) research/deye/grid_select.c -o dist/grid_select
 	./dist/grid_select --vectors >/dev/null
+	$(CC) $(CFLAGS) research/deye/modbus_crc.c -o dist/modbus_crc
+	./dist/modbus_crc --vectors >/dev/null
 
 test: research deye
 	node tests/hesp/profile.cjs
