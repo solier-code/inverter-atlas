@@ -19,6 +19,8 @@ deye:
 	mkdir -p dist
 	$(CC) $(CFLAGS) research/deye/footer.c -o dist/footer
 	./dist/footer --vectors >/dev/null
+	$(CC) $(CFLAGS) research/deye/grid_select.c -o dist/grid_select
+	./dist/grid_select --vectors >/dev/null
 
 test: research deye
 	node tests/hesp/profile.cjs

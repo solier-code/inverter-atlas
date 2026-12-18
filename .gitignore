@@ -23,6 +23,7 @@
 !/profiles/hesp.json
 !/research/deye/README.md
 !/research/deye/footer.c
+!/research/deye/grid_select.c
 !/research/hesp/README.md
 !/research/hesp/profile.c
 !/src/catalog.js

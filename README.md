@@ -34,7 +34,7 @@ A second family, **Deye**, is under survey. The [Deye report](research/deye/READ
 | SG15KHP3 / SG50KHP3 / SG80KHP3 (3-phase HV) | `V300x` / `V310x` / `V340x` | `C0xx` | Controller: TI C28x |
 | Single-phase LV | `MCU2_…`, 16 images | — | C28x instructions; load base unresolved |
 
-The Deye controllers share the TI C28x core and boot layout with SRNE HESP, so the recovery tooling transfers; the ARM display and the CRC-32 update container do not. Clean-room recovery of a Deye controller behavior is the next step.
+The Deye controllers share the TI C28x core and boot layout with SRNE HESP, so the recovery tooling transfers; the ARM display and the CRC-32 update container do not. The first controller behavior is reconstructed: the SG12KLP3 [grid-standard selector](research/deye/grid_select.c), whose accepted-id range grows across releases much as the SRNE E403 range does.
 
 ## Case study · Grid profile selection
 

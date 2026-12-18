@@ -1,10 +1,10 @@
-# Deye · firmware family survey
+# Deye · firmware family
 
-[Project](../../README.md) · [SRNE HESP study](../hesp/README.md) · [Footer checker](footer.c) · [Fingerprints](../../profiles/deye.json)
+[Project](../../README.md) · [SRNE HESP study](../hesp/README.md) · [Grid selection](grid_select.c) · [Footer checker](footer.c) · [Fingerprints](../../profiles/deye.json)
 
-**Question.** What does the public Deye firmware archive contain, on which processors do the images run, and what — if anything — is structurally shared with the SRNE HESP family?
+**Question.** What does the public Deye firmware archive contain, on which processors do the images run, what is structurally shared with the SRNE HESP family, and how does the main controller select its grid standard?
 
-This page records a first pass: an inventory, an independently verified update-container format, and the processor architecture of each image class. Deeper behavior recovery (Modbus dispatch, settings, grid-standard selection) is an open task below.
+This page records the inventory, an independently verified update-container format, the processor architecture of each image class, and a first reconstructed controller behavior (grid-standard selection, below). Further behavior recovery (Modbus dispatch, settings map) is an open task below.
 
 ## Provenance and authorization
 
@@ -56,7 +56,36 @@ All addresses are C28x **word** addresses; the image base word is `0x84000`, mat
 
 **Derived.** The labeled release number appears once in the image as a single little-endian word for most releases (e.g. `0x1175` in `…-1175-…`), sitting in startup data; the value `0x1150` also occurs incidentally elsewhere, so this is a weak identifier only.
 
-**Not established.** Exact chip part number and memory map, instruction/byte coverage, the Modbus register dispatch, the settings/EEPROM map, grid-standard selection, and fault logging. No clean-room reconstruction of a controller behavior has been produced yet.
+**Not established.** Exact chip part number and memory map, instruction/byte coverage, the Modbus register dispatch, the settings/EEPROM map, and fault logging.
+
+## Grid-standard selection (SG12KLP3)
+
+The first recovered controller behavior. A routine at word `0x09629F` in the V200x-1175 image selects the active grid standard. It reads a requested standard id, compares it with the id currently applied, and decides whether to re-apply a profile. When it applies one it dispatches through a jump table (base `0x0A9328`) to a per-standard initializer that fills the grid-protection parameter tables and sets a "loaded" flag.
+
+**Verified decision (1175).** Reconstructed independently as [`grid_select.c`](grid_select.c) and checked against the original instructions on a fail-closed C28x emulator over **84 cases** (requested id 0–37 plus 0x40, 0xFF, 0x100, 0x1175; applied id equal and not equal), with zero mismatches:
+
+| Condition | Result |
+|---|---|
+| requested == current, no re-init guard | No change; no profile re-applied |
+| requested ≠ current, requested ≤ `0x23` (0–35) | Store current := requested, dispatch the profile |
+| requested ≥ `0x24` | Out of range: the id is still stored, but no profile is applied |
+
+The per-standard threshold values (voltages, frequencies and trip times the initializers write) are vendor data and are deliberately **not** reproduced here; `grid_select.c` encodes only the accept/dispatch logic. The re-init guard that forces re-application of an unchanged id is modeled as a boolean; its exact sentinel words are unresolved.
+
+**Cross-release range.** The accepted-id ceiling (the `CMPB AL,#n` bound before the jump table) grows across releases — the same shape as the SRNE E403 range growth. Read from the identical dispatch idiom; emulator-verified for 1175 only.
+
+| Release | Bound | Grid standards accepted |
+|---|---|---|
+| V200x-1121 | `0x11` | 18 (ids 0–17) |
+| V200x-1150 | `0x17` | 24 (ids 0–23) |
+| V200x-1175 | `0x23` | 36 (ids 0–35) |
+| V200x-1183 | `0x27` | 40 (ids 0–39), tentative — a second nearby dispatcher uses `0x1f` |
+
+### Reproduce
+
+`make deye` builds and runs `grid_select --vectors`, printing the decision table with no vendor files. Checking it against an original image is a private step: disassemble `0x09629F` and emulate it with controlled requested/current ids, as recorded above.
+
+**Not established.** The per-standard parameter values, the names of the standards each id maps to (the archive's notes mention Austria OVE R25 and German VDE4105), persistence of the stored id, and the exact re-init guard. The bound for 1121, 1150 and 1183 is read from disassembly, not independently emulated.
 
 ## HMI (verified observation)
 
@@ -77,8 +106,8 @@ The shared C28x core means the project's recovery tooling and the C28x analysis 
 
 ## Limits and open questions
 
-1. **Controller behavior.** Recover the Modbus register dispatch and settings map of one SG12KLP3 release, then reconstruct one handler as clean-room C with a test-vector comparison against the original instructions, as done for the SRNE E403 handler. Several archive notes describe grid-code and zero-export behavior that would make good targets, once located in code.
-2. **Cross-release.** With 33 distinct SG12KLP3 releases, a comparison in the style of the SRNE E403 study is feasible for any handler once identified.
+1. **Controller behavior.** The grid-standard selector above is reconstructed; next is the Modbus register write path and the settings/EEPROM map, and the per-standard parameter tables (kept private) so a specific standard such as Austria R25 can be told from German VDE4105.
+2. **Cross-release.** Emulator-verify the selector bound for 1121, 1150 and 1183 (currently read from disassembly), and resolve the 1183 ambiguity, to confirm the accepted-range growth the way the SRNE E403 study did.
 3. **1PH controllers.** Resolve the load base/entry; the reset branch target lies outside the image at the `0x84000` assumption.
 4. **HMI.** Identify the specific Cortex-M part and whether the `MCU1` `C0xx` versioning corresponds to the SG12KLP3 bundles the archive documents.
 5. **Battery/logger images.** Classify the BMS and logger architectures.
